@@ -1,0 +1,3 @@
+chmod +x age.py
+./age.py
+./play_with_arrays.py | cat -e
